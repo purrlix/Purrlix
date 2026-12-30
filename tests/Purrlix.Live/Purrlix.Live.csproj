@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Purrlix.Live</RootNamespace>
+    <ApplicationManifest>..\..\src\Purrlix.Shell\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Purrlix.Hands\Purrlix.Hands.csproj" />
+  </ItemGroup>
+</Project>

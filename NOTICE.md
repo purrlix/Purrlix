@@ -1,18 +1,13 @@
 # Notice
 
-ITACHI is an unofficial, non-commercial fan project. It is not connected with, sponsored or approved by Masashi Kishimoto, Shueisha, Pierrot, TV Tokyo, VIZ Media, Marvel, or anyone else who owns the works it takes inspiration from.
+Purrlix is free, open-source software licensed under the MIT licence. Originally derived from the ITACHI project, all anime-inspired naming and character eye patterns have been removed and replaced with original MIT-licensed designs (`Deep Focus` / golden optical core).
 
-**What the MIT licence covers:** the source code, the generated sounds, the icon and the documents written for this project.
+**What the MIT licence covers:** the source code, shaders (`Fx.hlsl`, `Aperture.hlsl`), synthesised sounds, the icon, and the documents written for this project.
 
-**What it does not cover:**
+**What keeps its own licence:**
 
-- The name "Itachi", and the red eye patterns that the assistant's advanced state draws (the Sharingan and Mangekyō designs). They refer to the character Itachi Uchiha from *Naruto*. The rights in them belong to their owners, and nobody here can give you permission to use them.
 - Third-party software, models and typefaces, which keep their own licences. See `docs/THIRD_PARTY_LICENSES.md`.
 
-If you want to sell something based on this code, or publish it under your own brand, change the name and remove the eye patterns first. They are drawn by `marks` and `wheel` in `src/Itachi.Spatial/Fx.hlsl`.
-
-**An original alternative is built in.** Settings, Behaviour, "The eye when I think deeply", Original shows a golden twelve-line pattern made for this project, and ITACHI then calls it deep focus. That pattern is covered by the MIT licence.
-
-No footage, music, voice or sound from any anime, film or game is included.
+No footage, music, character artwork, voice or sound from any anime, film or game is included.
 
 If you own rights in something here and want it changed, open an issue in the project's repository.

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>PurrlixSettings</AssemblyName>
+    <ApplicationIcon>..\..\assets\purrlix.ico</ApplicationIcon>
+    <RootNamespace>Purrlix.Control</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>..\Purrlix.Shell\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="..\..\assets\fonts\Anek.ttf" Link="Anek.ttf" />
+    <PackageReference Include="QRCoder" Version="1.10.0" />
+    <ProjectReference Include="..\Purrlix.Core\Purrlix.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,6 +1,6 @@
 # Design system
 
-ITACHI has no window. It lives on one thin line at the top of the screen. Everything grows out of that line and goes back into it. If there is nothing worth saying, there is nothing to see.
+Purrlix has no window. It lives on one thin line at the top of the screen. Everything grows out of that line and goes back into it. If there is nothing worth saying, there is nothing to see.
 
 ## Principles
 
@@ -33,7 +33,7 @@ Nine graphite leaves in a five-part mount: a mechanical iris, drawn in real time
 - **Advanced:** the leaves separate and a second layer turns the other way behind them. It appears only while long reasoning is really running.
 - **Finished:** the leaves shut, and the whole thing folds back into the line.
 
-**About the Sharingan and Mangekyō Sharingan:** the cinematic directive asked for those exact designs. They are copyrighted character artwork, so I did not reproduce them, or anything meant to pass for them. The Aperture is an original design that meets the rest of the directive: mechanical assembly, two distinct states, synchronised sound, interruption and reduced motion.
+**Deep Focus:** Purrlix uses original cyan and gold optical shaders (`Fx.hlsl` and `Aperture.hlsl`) to provide mechanical assembly, two distinct states (Ambient and Deep Focus), synchronised sound, interruption and reduced motion under the MIT licence.
 
 ## Motion levels
 
@@ -64,6 +64,6 @@ Short, plain sentences. The answer first, then the reason. An error says what ha
 | Knowledge | right edge | a person or topic, with its source |
 | Reading | right edge | research and long answers |
 | Notice | under the line | short results, questions needing yes or no |
-| Pointer | anywhere | ITACHI's own cursor and marks, separate from yours |
+| Pointer | anywhere | Purrlix's own cursor and marks, separate from yours |
 
 See `docs/screenshots` and `docs/demo`.
